@@ -65,64 +65,6 @@ Checklist mínimo:
 #Tamaño de mi dataframe
 df.shape : (87556, 22)
 
-#Columnas
-df.columns.tolist()
-['MES',
- 'CLIENTE',
- 'LINEA_RENOVADO',
- 'PLAZO_RENOVADO',
- 'FLAG_VENTA',
- 'USO_LINEA_TOTAL_TC_T2',
- 'USO_TRIM_LINEA_BBVA',
- 'NR_ENTIDADES_TOTAL_T2',
- 'DIFF_NRO_ENTIDA_TOTALES_T2_T12',
- 'SDO_CONSUMO_T2',
- 'RESENCIA_OFERTA_PLD_RENOVADO',
- 'Ahorro_Sldo_Bco_T1',
- 'PConsumo_Sldo_Bco_T1',
- 'SDO_BCO_tot_sm_pasivo_Bco_6M',
- 'EDAD',
- 'SEXO',
- 'EST_CIVIL',
- 'ANTIGUEDAD_MES',
- 'REGION',
- 'FLAG_LIMA_PROVINCIA',
- 'SUELDO_ESTIMADO',
- 'CUBRIR_DEUDA_CONSUMO_SF_RENOVA_PLD']
-
-#Renombro algunas columnas para un mejor entendimiento
-df.rename(columns={'LINEA_RENOVADO':'Linea_Renovado','PLAZO_RENOVADO':'Plazo_Renovado', 'USO_LINEA_TOTAL_TC_T2':'Uso_Linea',
-                   'USO_TRIM_LINEA_BBVA':'Uso_TrimLinea','NR_ENTIDADES_TOTAL_T2':'Nro_Entidades',
-                   'DIFF_NRO_ENTIDA_TOTALES_T2_T12':'Dif_Entidades','SDO_CONSUMO_T2':'Saldo_Consumo',
-                   'RESENCIA_OFERTA_PLD_RENOVADO':'Meses_oferta','Ahorro_Sldo_Bco_T1':'Ahorro',
-                   'PConsumo_Sldo_Bco_T1':'Prestamo_vigente','SDO_BCO_tot_sm_pasivo_Bco_6M':'Promed_6Mdeuda',
-                   'FLAG_LIMA_PROVINCIA':'Flag_LimProv',
-                   'CUBRIR_DEUDA_CONSUMO_SF_RENOVA_PLD':'Deuda_Cubierta%'}, inplace=True)
-df.columns.tolist()
-
-['MES',
- 'CLIENTE',
- 'Linea_Renovado',
- 'Plazo_Renovado',
- 'FLAG_VENTA',
- 'Uso_Linea',
- 'Uso_TrimLinea',
- 'Nro_Entidades',
- 'Dif_Entidades',
- 'Saldo_Consumo',
- 'Meses_oferta',
- 'Ahorro',
- 'Prestamo_vigente',
- 'Promed_6Mdeuda',
- 'EDAD',
- 'SEXO',
- 'EST_CIVIL',
- 'ANTIGUEDAD_MES',
- 'REGION',
- 'Flag_LimProv',
- 'SUELDO_ESTIMADO',
- 'Deuda_Cubierta%']
-
 df
 <html>
 <body>
