@@ -58,20 +58,6 @@ df
 <!--StartFragment--><html><head></head><body><div id="output-area"><span id="output-header"> </span><div id="output-body"><div class="execute_result output-id-1"><div class="output_subarea output_html rendered_html">
   <div id="df-e6d01938-ce35-416d-8fc2-75f31e5e9618" class="colab-df-container">
     <div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-
   | MES | CLIENTE | Linea_Renovado | Plazo_Renovado | FLAG_VENTA | Uso_Linea | Uso_TrimLinea | Nro_Entidades | Dif_Entidades | Saldo_Consumo | ... | Prestamo_vigente | Promed_6Mdeuda | EDAD | SEXO | EST_CIVIL | ANTIGUEDAD_MES | REGION | Flag_LimProv | SUELDO_ESTIMADO | Deuda_Cubierta%
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 201506 | 1 | 3770 | 12 | 0 | 0.000000 | 0.000000 | 1 | -1 | 271.12 | ... | 457 | 3754.333333 | 25.0 | M | S | 23.0 | LIMA NORTE | 1 | 3531.0 | 0.071915
