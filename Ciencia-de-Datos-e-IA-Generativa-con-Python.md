@@ -11,6 +11,8 @@ Diccionario
 <img width="892" height="532" alt="image" src="https://github.com/user-attachments/assets/30b02e75-e27d-4aa9-8651-62e2957807ed" />
 
 1) Carga de datos
+https://colab.research.google.com/drive/1P9S0kSnHSS7ELV0wBp-sioj9XNDDDEkZ#scrollTo=C3KwisNjvFF6&fullscreenOutput=true
+
 <html>
 <body>
   | MES | CLIENTE | LINEA_RENOVADO | PLAZO_RENOVADO | FLAG_VENTA | USO_LINEA_TOTAL_TC_T2 | USO_TRIM_LINEA_BBVA | NR_ENTIDADES_TOTAL_T2 | DIFF_NRO_ENTIDA_TOTALES_T2_T12 | SDO_CONSUMO_T2 | ... | PConsumo_Sldo_Bco_T1 | SDO_BCO_tot_sm_pasivo_Bco_6M | EDAD | SEXO | EST_CIVIL | ANTIGUEDAD_MES | REGION | FLAG_LIMA_PROVINCIA | SUELDO_ESTIMADO | CUBRIR_DEUDA_CONSUMO_SF_RENOVA_PLD
