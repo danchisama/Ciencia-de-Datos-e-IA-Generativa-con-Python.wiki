@@ -16,19 +16,6 @@ Diccionario
 <!--StartFragment--><html><head></head><body><div id="output-area"><span id="output-header"> </span><div id="output-body"><div class="execute_result output-id-1"><div class="output_subarea output_html rendered_html">
   <div id="df-2d897a69-47f2-4a50-92f8-a4dafbd948a6" class="colab-df-container">
     <div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
 
   | MES | CLIENTE | LINEA_RENOVADO | PLAZO_RENOVADO | FLAG_VENTA | USO_LINEA_TOTAL_TC_T2 | USO_TRIM_LINEA_BBVA | NR_ENTIDADES_TOTAL_T2 | DIFF_NRO_ENTIDA_TOTALES_T2_T12 | SDO_CONSUMO_T2 | ... | PConsumo_Sldo_Bco_T1 | SDO_BCO_tot_sm_pasivo_Bco_6M | EDAD | SEXO | EST_CIVIL | ANTIGUEDAD_MES | REGION | FLAG_LIMA_PROVINCIA | SUELDO_ESTIMADO | CUBRIR_DEUDA_CONSUMO_SF_RENOVA_PLD
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
